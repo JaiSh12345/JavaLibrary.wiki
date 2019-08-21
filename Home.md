@@ -14,4 +14,10 @@ Started: 19/08/2019
      * Expand and flesh out classes by 21/09/2019
      * Meet again at 20/08/2019
 #### Meeting #2 at 20/08/2019:
+   * Decisions: Discussed strategy and observer design patterns, explored GitHub.
+   * Future:
+     * Complete class list in 2 days.
+     * No meeting tomorrow. Next in 2 days.
+     * Discuss and edit/expand class list with data members and member methods.
+#### Meeting #3 at 22/08/2019:
    * Yet to occur.
