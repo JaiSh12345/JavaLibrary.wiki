@@ -20,4 +20,9 @@ Started: 19/08/2019
      * No meeting tomorrow. Next in 2 days.
      * Discuss and edit/expand class list with data members and member methods.
 #### Meeting #3 at 22/08/2019:
+   * Decisions: Adopted the created class list, discussion on their contents next week.
+   * Future:
+     * Meeting on Monday, 26 August 2019.
+     * To fill in the contents of the classes and their inter-relations.
+#### Meeting #4 at 26/08/2019:
    * Yet to occur.
