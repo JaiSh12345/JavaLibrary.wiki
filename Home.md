@@ -25,4 +25,9 @@ Started: 19/08/2019
      * Meeting on Monday, 26 August 2019.
      * To fill in the contents of the classes and their inter-relations.
 #### Meeting #4 at 26/08/2019:
+   * Decisions: Content creation postponed. Will work on GUI design first.
+   * Future:
+     * Meet on 29 August 2019 to discuss possible designs for Library.
+     * Until then, work on individual designs.
+#### Meeting #5 at 29/08/2019:
    * Yet to occur.
