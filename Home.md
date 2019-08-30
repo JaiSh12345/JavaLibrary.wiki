@@ -30,4 +30,10 @@ Started: 19/08/2019
      * Meet on 29 August 2019 to discuss possible designs for Library.
      * Until then, work on individual designs.
 #### Meeting #5 at 29/08/2019:
+   * Decisions: Created HomePage design along with SideBar and UserBar.
+   * Future:
+     * Meet on 1 September 2019 to start work on designs.
+     * Continue designing other pages.
+
+#### Meeting #6 at 1/09/2019:
    * Yet to occur.
